@@ -22,11 +22,6 @@ app.use(
 app.use(express.json());
 app.use(cookieParser());
 
-//tesing route
-app.get("/", (req, res) => {
-  res.send("working");
-});
-
 // Routes
 app.use("/api/auth", authRoutes);
 
